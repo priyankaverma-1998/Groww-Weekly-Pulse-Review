@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.json
+!phase3_output.json
+*.csv
+!frontend/reviews.csv
+!clean_reviews.csv
+!groww_google_reviews.csv

@@ -1,0 +1,34 @@
+{
+  "themes": [
+       {
+           "name": "Withdrawal Issues",
+           "summary": "Withdrawals are pending or stuck",
+           "quote": "Withdrawal has been pending for too long. This is unacceptable.",
+           "actionable_recommendation": "Implement a faster and more reliable withdrawal process"
+       },
+       {
+           "name": "Trading Glitches",
+           "summary": "App glitches affect trading experience",
+           "quote": "I was trading in crude oil, but I couldn't exit my position",
+           "actionable_recommendation": "Conduct thorough testing to identify and fix trading glitches"
+       },
+       {
+           "name": "Customer Support",
+           "summary": "Poor customer support experience",
+           "quote": "I have repeatedly raised concerns, but my issue is not being properly investigated",
+           "actionable_recommendation": "Hire more customer support staff and provide them with better training"
+       },
+       {
+           "name": "Feature Requests",
+           "summary": "Users request new features or improvements",
+           "quote": "Your app is really good, but it is lacking international markets",
+           "actionable_recommendation": "Prioritize feature requests based on user feedback and implement them in a timely manner"
+       },
+       {
+           "name": "Account Discrepancies",
+           "summary": "Users experience discrepancies in their accounts",
+           "quote": "My invested amount was showing approximately ₹1,05,000, and later it dropped to around ₹85,000",
+           "actionable_recommendation": "Implement a more robust accounting system to prevent discrepancies and provide transparent transaction records"
+       }
+   ]
+}
